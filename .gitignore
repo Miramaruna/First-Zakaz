@@ -1,0 +1,81 @@
+# API ключи и конфигурация
+config.yaml
+.env
+*.key
+*.pem
+
+# Логи
+logs/
+*.log
+
+# Временные файлы
+workspace/temp/
+workspace/cache/
+*.tmp
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Виртуальное окружение
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ОС
+.DS_Store
+Thumbs.db
+
+# Промежуточные файлы проекта
+workspace/frames/
+workspace/upscaled_frames/
+workspace/intermediate/
+
+# Готовые публикации (можно включить в репозиторий по желанию)
+# publish/
+
+config.yaml.template
+*/config.yaml
+*.yaml
+.env.template
+*.env
+*.txt
+*.json
+*.jsonl
+*.jsonl.gz
+*.jsonl.gz.part
+*.jsonl.gz.part.1
+*.jsonl.gz.part.2
+*.jsonl.gz.part.3
+*.jsonl.gz.part.4
+*.jsonl.gz.part.5
+*.jsonl.gz.part.6
+*.jsonl.gz.part.7
+*.jsonl.gz.part.8
+*.jsonl.gz.part.9
+*.jsonl.gz.part.10
+*.jsonl.gz.part.11
+*.jsonl.gz.part.12
+*.jsonl.gz.part.13
+*.jsonl.gz.part.14
+*.jsonl.gz.part.15
+*.jsonl.gz.part.16
+*.jsonl.gz.part.17
+*.jsonl.gz.part.18
+*.jsonl.gz.part.19
+*.jsonl.gz.part.20
+*/config
+config/
+*/config/
+/config/
+*/config
+config.yaml/
+*/config.yaml/
+/config.yaml/
